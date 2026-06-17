@@ -1,6 +1,6 @@
 import Vue from "vue";
 import VueRouter from "vue-router";
-import ContadorPage from "../pages/ContadorPage.vue";
+import UserProfile from "../pages/UserProfile.vue";
 
 Vue.use(VueRouter);
 
@@ -10,8 +10,8 @@ const router = new VueRouter({
   routes: [
     {
       path: "/",
-      name: "contador",
-      component: ContadorPage,
+      name: "profile",
+      component: UserProfile,
     },
   ],
 });
