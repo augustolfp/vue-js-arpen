@@ -1,11 +1,11 @@
 import Vue from "vue";
+import Vuetify from "vuetify";
+import "vuetify/dist/vuetify.min.css";
 
 import App from "./App.vue";
 import router from "./router";
 
-import "./assets/reset.css";
-import "./assets/base.css";
-import "./assets/utilityClasses.css";
+Vue.use(Vuetify);
 
 new Vue({
   router,
