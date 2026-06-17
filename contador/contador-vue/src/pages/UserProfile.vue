@@ -9,8 +9,19 @@ export default {
 </script>
 
 <template>
-  <div>User profile page</div>
+  <div class="root">
+    <v-card>
+      <v-card-title>
+        opa
+      </v-card-title>
+    </v-card>
+  </div>
 </template>
 
 <style scoped>
+.root {
+  background-color: #EEEEEE;
+  height: 100vh;
+  padding: 32px;
+}
 </style>
